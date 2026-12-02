@@ -1,10 +1,17 @@
 # TrackStuff
 
+> [!WARNING]
+> For transparency: this project is developed with the help of AI (Claude Code). Review the code accordingly before relying on it.
+
+> [!NOTE]
+> Personal project: no store release is planned, releases are published on GitHub only. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+
 Minimal Android app to track movies, series, documentaries and anime. Kotlin, Jetpack Compose, Room.
 
-> Personal project, built with AI assistance (Claude Code). No store release is planned: releases are
-> published here on GitHub only (installable with [Obtainium](https://github.com/ImranR98/Obtainium)).
-> See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+<a href="https://github.com/UsernameAlreadyTakenSHT/TrackStuff/releases/latest"><img src="branding/get-it-on-github.png" alt="Get it on GitHub" height="55"></a>
+<a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2FUsernameAlreadyTakenSHT%2FTrackStuff"><img src="branding/get-it-on-obtainium.png" alt="Get it on Obtainium" height="55"></a>
+
+## Features
 
 - **Library**: Continue watching · Start watching · History, with season/episode progress.
 - **Discover**: trending, popular and new titles from TMDB, TVDB, IMDb (Top 250, Popular now) and omdb.org.
@@ -13,7 +20,7 @@ Minimal Android app to track movies, series, documentaries and anime. Kotlin, Je
 - **Sync** with Trakt and Simkl, automatic and two-way (statuses, progress, removals).
 - Everything is cached; explicit refreshes are limited to once an hour. Library export / import as JSON.
 
-## Setup
+## API keys
 
 Put your keys in `local.properties` (git-ignored) or enter them in Settings. All are optional: a
 missing source is simply skipped.
@@ -28,6 +35,12 @@ SIMKL_CLIENT_ID=…         # https://simkl.com/settings/developer/
 SIMKL_CLIENT_SECRET=…
 ```
 
+## Privacy
+
+TrackStuff collects nothing: no analytics, no ads, no trackers. It talks only to the data services
+listed under Credits, and to Trakt and Simkl once you connect an account. The library stays on the
+device; export it as JSON to keep a copy.
+
 ## Build
 
 ```
@@ -39,7 +52,9 @@ SIMKL_CLIENT_SECRET=…
 
 On Windows without a JDK on the PATH: `JAVA_HOME="C:/Program Files/Android/Android Studio/jbr"`.
 
-## Credits & licenses
+## Credits & Licensing
+
+- **Logo icon**: play mark from [Tabler Icons](https://github.com/tabler/tabler-icons) (`player-play-filled`), MIT License.
 
 ### Data services
 
@@ -53,10 +68,6 @@ On Windows without a JDK on the PATH: `JAVA_HOME="C:/Program Files/Android/Andro
 | <img src="docs/logos/rottentomatoes.svg" height="44" alt=""> <img src="docs/logos/metacritic.svg" height="44" alt=""> | [Rotten Tomatoes](https://www.rottentomatoes.com/) · [Metacritic](https://www.metacritic.com/) | Scores | Values via OMDb API; the chips open the official sites. |
 | <img src="docs/logos/trakt.png" height="48" alt=""> | [Trakt](https://trakt.tv/) | Sync | Trakt API terms. |
 | <img src="docs/logos/simkl.png" height="48" alt=""> | [Simkl](https://simkl.com/) | Sync | Simkl API terms. |
-
-### Artwork
-
-The launcher icon's play mark is [Tabler Icons](https://github.com/tabler/tabler-icons)' `player-play-filled`, under the MIT License.
 
 ### Open-source libraries
 
@@ -72,3 +83,5 @@ All under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 TrackStuff is a personal, non-commercial app. Each service is used under its own terms; posters and
 metadata belong to their respective owners.
+
+Project licensed under the [MIT License](LICENSE). The license covers the code only: data, posters and logos from the services above stay under their own terms.
