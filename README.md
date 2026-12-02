@@ -1,3 +1,5 @@
+<img src="branding/logo.svg" width="96" align="right" alt="">
+
 # TrackStuff
 
 > [!WARNING]

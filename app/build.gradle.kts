@@ -30,7 +30,8 @@ ksp {
 android {
     namespace = "io.github.usernamealreadytakensht.trackstuff"
     compileSdk {
-        version = release(37)
+        // Compose 1.13 (BOM 2026.11) needs the 37.1 APIs.
+        version = release(37) { minorApiLevel = 1 }
     }
 
     defaultConfig {

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="18 18 72 72">
+  <!-- The launcher icon as a launcher shows it: the middle 72dp of the 108dp adaptive icon, round. -->
+  <circle cx="54" cy="54" r="36" fill="#7C8CE0"/>
+  <g transform="translate(54 54) scale(1.875) translate(-12 -12)">
+    <path fill="#1D2028" d="M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z"/>
+  </g>
+</svg>
