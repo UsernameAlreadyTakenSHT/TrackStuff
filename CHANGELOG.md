@@ -1,4 +1,6 @@
-## Unreleased
+## v0.2.0 — 2026-12-02
+
+A maintenance release: the libraries the app is built with, brought up to date; no new feature.
 
 - Updated libraries: Android Gradle plugin 9.5.3, Kotlin 2.5.0, KSP 2.3.14, Gradle 9.9.3, Compose BOM 2026.11.01, Activity 1.13.0, Core 1.19.1, Lifecycle 2.11.1, Navigation 3 1.2.2, Room 2.8.5, DataStore 1.3.0, OkHttp 5.5.1, Retrofit 3.0.0, kotlinx.coroutines 1.11.0, kotlinx.serialization 1.13.0, Commons Compress 1.28.0, AndroidX Test 1.7.0 / JUnit 1.3.0 / Espresso 3.7.0.
 - Now compiled against API 37.1; nothing changes on the phone.
