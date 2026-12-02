@@ -54,6 +54,10 @@ On Windows without a JDK on the PATH: `JAVA_HOME="C:/Program Files/Android/Andro
 | <img src="docs/logos/trakt.png" height="48" alt=""> | [Trakt](https://trakt.tv/) | Sync | Trakt API terms. |
 | <img src="docs/logos/simkl.png" height="48" alt=""> | [Simkl](https://simkl.com/) | Sync | Simkl API terms. |
 
+### Artwork
+
+The launcher icon's play mark is [Tabler Icons](https://github.com/tabler/tabler-icons)' `player-play-filled`, under the MIT License.
+
 ### Open-source libraries
 
 All under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
